@@ -38,4 +38,4 @@ a.	Try to change the number of hidden layer and the activation to tanh or sigmoi
 ** Bonus point:
 5.	Convert the sequential model to API model.
  
-https://github.com/NikhithaKolluri8563/DL_ICP2/blob/master/DL_ICP2_5.png?raw=true
+![](https://github.com/NikhithaKolluri8563/DL_ICP2/blob/master/DL_ICP2_5.png?raw=true)
